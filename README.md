@@ -56,4 +56,4 @@ A simple REST API built using Node.js and Express.js to manage user records.
 | DELETE | /api/users/:id | Delete user |
 
 ## GitHub Repository
-https://github.com/mum10221226er019/CodeOrbitTech-Internship-
+https://github.com/mtu10221226er019/CodeOrbitTech-Internship-.git
