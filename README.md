@@ -23,7 +23,7 @@ A simple REST API built using Node.js and Express.js to manage user records.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mum10221226er019/CodeOrbitTech-Internship-.git
+   git clone https://github.com/mtu10221226er019/CodeOrbitTech-Internship-.git
    ```
 
 2. Open the project folder:
